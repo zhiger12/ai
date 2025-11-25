@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI World — Discover AI Universe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="hero-body">
+    <header class="hero-top container">
+      <h1 class="logo">
+        <span class="logo-main">FindMy</span><span class="logo-ai">AI</span>
+      </h1>
+    </header>
+
+    <!-- дальше оставляешь свой hero-main, видео, текст и т.д. как было -->
+
+    <!-- HERO VIDEO + TEXT -->
+    <main class="container hero-main">
+      <section class="hero-section">
+        <div class="hero-media">
+          <video class="hero-video" autoplay loop muted playsinline>
+            <source src="assets/hero-sphere.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="hero-text">
+          <h1 id="typed-title" class="hero-title"></h1>
+          <p id="typed-subtitle" class="hero-subtitle"></p>
+        </div>
+      </section>
+
+      <!-- AI TYPES (3 БОЛЬШИЕ КАРТОЧКИ В РЯДУ) -->
+      <section class="ai-types">
+        <div class="type-card" data-desc="LLMs, chatbots and writing copilots.">
+          Text & Chat AI
+        </div>
+        <div
+          class="type-card"
+          data-desc="Create images and art from pure text."
+        >
+          Image Generation
+        </div>
+        <div
+          class="type-card"
+          data-desc="Turn prompts into motion and cinematic clips."
+        >
+          Video Generation
+        </div>
+        <div
+          class="type-card"
+          data-desc="Code completion, refactors and dev copilots."
+        >
+          Programming / Code
+        </div>
+        <div class="type-card" data-desc="Voice cloning, dubbing and TTS.">
+          Voice & Speech
+        </div>
+        <div
+          class="type-card"
+          data-desc="Generate full tracks, loops and soundscapes."
+        >
+          Music Creation
+        </div>
+        <div
+          class="type-card"
+          data-desc="Automation, analytics and productivity AI."
+        >
+          Business & Productivity
+        </div>
+        <div
+          class="type-card"
+          data-desc="Tutors, learning companions and study helpers."
+        >
+          Learning & Tutoring
+        </div>
+        <div
+          class="type-card"
+          data-desc="All-in-one AI platforms that do many things."
+        >
+          Multi-Tool Platforms
+        </div>
+      </section>
+    </main>
+
+    <section class="marquee-wrap">
+      <!-- ВЕРХНЯЯ ЛИНИЯ — двигается слева направо -->
+      <div class="logos-row logos-row-top">
+        <div class="logos-track">
+          <!-- НАБОР 1 -->
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238717.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238719.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238722.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238723.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238735.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238747.jpg" />
+          </div>
+
+          <!-- КОПИЯ НАБОРА (для бесконечности) -->
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238717.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238719.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238722.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238723.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238735.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238747.jpg" />
+          </div>
+        </div>
+      </div>
+
+      <!-- НИЖНЯЯ ЛИНИЯ — двигается справа налево -->
+      <div class="logos-row logos-row-bottom">
+        <div class="logos-track logos-track-reverse">
+          <!-- НАБОР 1 -->
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238717.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238719.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238722.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238723.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238735.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238747.jpg" />
+          </div>
+
+          <!-- КОПИЯ -->
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238717.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238719.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238722.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238723.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238735.jpg" />
+          </div>
+          <div class="logo-pill">
+            <img src="assets/logos/5253821734589238747.jpg" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- START BUTTON -->
+    <div class="start-container">
+      <button id="start-btn" class="start-btn">START</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

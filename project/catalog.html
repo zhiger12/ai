@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI World — Catalog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="catalog-body">
+    <!-- overlay for mobile sidebar -->
+    <div class="sidebar-backdrop"></div>
+
+    <!-- TOP BAR -->
+    <header class="catalog-top container">
+      <h1 class="logo">AI WORLD</h1>
+
+      <!-- mobile filters toggle -->
+      <button class="filters-toggle-btn" type="button">
+        <span>☰</span>
+        Filters
+      </button>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <main class="catalog-layout container">
+      <!-- SIDEBAR: FILTERS -->
+      <aside class="catalog-sidebar">
+        <!-- SEARCH -->
+        <div class="sidebar-block">
+          <div class="filter-block-label">SEARCH</div>
+          <div class="search-input-wrap">
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Search AI tools..."
+            />
+          </div>
+        </div>
+
+        <!-- TYPE FILTERS -->
+        <div class="sidebar-block">
+          <div class="filter-block-label">TYPE</div>
+          <div class="chips-row">
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Text / Chat AI"
+              type="button"
+            >
+              Text / Chat AI
+            </button>
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Image generation"
+              type="button"
+            >
+              Image generation
+            </button>
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Video generation"
+              type="button"
+            >
+              Video generation
+            </button>
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Programming / Code"
+              type="button"
+            >
+              Programming / Code
+            </button>
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Voice / TTS"
+              type="button"
+            >
+              Voice / TTS
+            </button>
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Music"
+              type="button"
+            >
+              Music
+            </button>
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Business / Productivity"
+              type="button"
+            >
+              Business / Productivity
+            </button>
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Learning / Tutoring"
+              type="button"
+            >
+              Learning / Tutoring
+            </button>
+            <button
+              class="chip"
+              data-filter-type="category"
+              data-value="Multi-tools / Platforms"
+              type="button"
+            >
+              Multi-tools / Platforms
+            </button>
+          </div>
+        </div>
+
+        <!-- PRICING FILTERS -->
+        <div class="sidebar-block">
+          <div class="filter-block-label">PRICING</div>
+          <div class="chips-row">
+            <button
+              class="chip"
+              data-filter-type="pricing"
+              data-value="free"
+              type="button"
+            >
+              Free
+            </button>
+            <button
+              class="chip"
+              data-filter-type="pricing"
+              data-value="freemium"
+              type="button"
+            >
+              Freemium
+            </button>
+            <button
+              class="chip"
+              data-filter-type="pricing"
+              data-value="paid"
+              type="button"
+            >
+              Paid
+            </button>
+          </div>
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+          <span>
+            <span style="opacity: 0.6">TOOLS:</span>
+            <span id="tool-count">00</span>
+          </span>
+          <span>AI catalog</span>
+        </div>
+      </aside>
+
+      <!-- MAIN CATALOG -->
+      <section class="catalog-main">
+        <div class="catalog-header-row">
+          <div>
+            <h2 class="catalog-title">AI CATALOG</h2>
+            <p class="catalog-subtitle">
+              Browse AI for text, images, video, code, voice, music, business
+              and learning — all in one place.
+            </p>
+          </div>
+        </div>
+
+        <!-- GRID OF AI TOOLS -->
+        <div class="ai-grid">
+          <!-- script.js + ai-data.js will render cards here -->
+        </div>
+      </section>
+    </main>
+
+    <!-- DATA + LOGIC -->
+    <script src="ai-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
